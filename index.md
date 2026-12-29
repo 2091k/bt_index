@@ -25,6 +25,7 @@
 | 版本 | 发布版本 | 发布日期 | 地点 | 下载地址 | 激活程序 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | BarTender 12.1 | 12.1.1 | 2026/9/29 | 全球 | [官网下载](https://portal.seagullscientific.com/downloads/PrepareDownload?type=BarTender&fileName=https://downloads1.bartendersoftware.com.cn/BarTender/12.1/BT12.1.1_256889_Full_x64.exe) | - |
+| BarTender 12.1 | 12.1.0 | 2026/9/29 | 全球 | [官网下载](https://portal.seagullscientific.com/downloads/PrepareDownload?type=BarTender&fileName=https://downloads1.bartendersoftware.com.cn/BarTender/12.1/BT12.1.0_256160_Full_x64.exe) | - |
 | BarTender 12.0 | 12.0.1 | 2026/4/10 | 全球 | [官网下载](https://portal.seagullscientific.com/downloads/PrepareDownload?type=BarTender&fileName=https://downloads1.bartendersoftware.com.cn/BarTender/12.0/BT12.0.1_253640_Full_x64.exe) | - |
 | BarTender 11.11 | 11.11.0 | 2025/12/19 | 全球 | [官网下载](https://portal.seagullscientific.com/downloads/PrepareDownload?type=BarTender&fileName=https://downloads1.bartendersoftware.com.cn/BarTender/11.11/BT11.11.0_250059_Full_x64.exe) | - |
 | BarTender 11.8 | 11.8 | 2025/10/13 | 全球 | [官网下载](https://portal.seagullscientific.com/downloads/PrepareDownload?type=BarTender&fileName=https://downloads1.bartendersoftware.com.cn/BarTender/11.8/BT11.8.0_247912_Full_x64.exe) | - |
